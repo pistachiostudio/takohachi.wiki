@@ -1,2 +1,3 @@
-cutom sidebar
-pistachio genkai hello
+- Home
+- [Minecraft sever](https://pistachiogaming.memo.wiki/)
+- ducky keyboard setting
