@@ -1,7 +1,5 @@
-<img src="https://image01.seesaawiki.jp/p/o/pistachiogaming-memo/yi4LpyJ388.gif" width="300px">
-
-
 ## ようこそピスタチオゲーム部親睦会wikiへ
+<img src="https://image01.seesaawiki.jp/p/o/pistachiogaming-memo/yi4LpyJ388.gif" width="300px">
 
 
 ## readme
